@@ -30,4 +30,4 @@ ht-degree: 0%
 
 I webinar on-demand acquisiscono e perfezionano i lead che si sono registrati per l’evento e non vi hanno partecipato, ma desiderano ottenere informazioni relative all’evento guardando la registrazione.
 
->[!VIDEO](https://video.tv.adobe.com/v/3436552/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3506204/?captions=ita&learn=on)
